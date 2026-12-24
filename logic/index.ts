@@ -1,5 +1,6 @@
-// Grant Tracking: the logic and screen of the sample plugin.
+// Grant Tracking: the logic and screens of the sample plugin.
 import { records, ValidationError } from "mission-flow"
+import { board } from "./board"
 import { addDays, today } from "./dates"
 import { overview } from "./overview"
 
@@ -41,4 +42,4 @@ export const schedules = {
 }
 
 // The screens this plugin draws, by the ids in its manifest.
-export const screens = { overview }
+export const screens = { overview, board }

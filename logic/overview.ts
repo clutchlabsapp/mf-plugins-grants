@@ -14,7 +14,7 @@ const start: State = { funder: "", status: "", search: "" }
 
 // Whole dollars with commas. The sandbox has no locale formatting, so this
 // does it by hand.
-const money = (n: number) => "$" + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",")
+export const money = (n: number) => "$" + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",")
 
 export const overview = {
   render(saved: State | null) {
