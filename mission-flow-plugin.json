@@ -15,6 +15,7 @@
     "schedules": [{ "name": "remindDeadlines", "every": "day" }]
   },
   "screens": [
-    { "id": "overview", "title": "Grants by funder", "audience": "everyone" }
+    { "id": "overview", "title": "Grants by funder", "audience": "everyone" },
+    { "id": "board", "title": "Grants by status", "audience": "everyone" }
   ]
 }
