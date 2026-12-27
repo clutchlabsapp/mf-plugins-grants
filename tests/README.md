@@ -29,17 +29,17 @@ step, and MissionFlow's own log.
 
 ## Choosing which MissionFlow to test with
 
-The tests use `clutchlabsapp/mission-flow:prerelease`, the newest pre-release.
+The tests use `clutchlabsapp/mission-flow:latest`, the newest image.
 Docker keeps the copy it downloaded first, so get the newest before you test:
 
 ```sh
-docker pull clutchlabsapp/mission-flow:prerelease
+docker pull clutchlabsapp/mission-flow:latest
 ```
 
 To test with another, name its image:
 
 ```sh
-MF_IMAGE=clutchlabsapp/mission-flow:v2026.12.22-rc7 npm test
+MF_IMAGE=clutchlabsapp/mission-flow:v2026.12.25 npm test
 ```
 
 It must be at least the `minMissionFlowVersion` in the plugin's manifest.
